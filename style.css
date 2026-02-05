@@ -1,0 +1,65 @@
+/* Global Styles */
+.main {
+    background-color: #f8f9fa;
+    color: #1a1a1a;
+    font-family: 'Inter', sans-serif;
+}
+.stApp {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+/* Headings */
+h1, h2, h3 {
+    color: #2c3e50;
+    font-weight: 700;
+}
+
+/* Cards/Containers */
+.css-1r6slb0, .stMarkdown, .stDataFrame {
+    background: #ffffff;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+/* Buttons */
+.stButton > button {
+    background: linear-gradient(45deg, #4b6cb7, #182848);
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: transform 0.2s, box-shadow 0.2s;
+    width: 100%;
+}
+.stButton > button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background-color: #ffffff;
+    border-right: 1px solid #e9ecef;
+}
+
+/* Inputs */
+.stTextInput > div > div > input, .stNumberInput > div > div > input, .stSelectbox > div > div  {
+    border-radius: 8px;
+    border: 1px solid #ced4da;
+}
+
+/* Success/Error Messages */
+.stAlert {
+    border-radius: 10px;
+    font-weight: 500;
+}
+
+/* Hide Streamlit Elements */
+#MainMenu {visibility: hidden;}
+footer {visibility: hidden;}
+header {visibility: hidden;}
+[data-testid="stToolbar"] {visibility: hidden;}
+.stDeployButton {display:none;}
